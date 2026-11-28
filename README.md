@@ -10,8 +10,8 @@ B.Tech Computer Science & Engineering student at Rajagiri School of Engineering 
 - **Databases & Cloud:** PostgreSQL, MySQL, SQLite, Supabase, AWS (EC2, S3), GCP, Docker, Linux, Git
 
 ### 🚀 Projects & Coursework
-1. **[federated-wifi-infrastructure](./federated-wifi-infrastructure)** — Prototype for a centrally managed public Wi-Fi network with FastAPI microservices, JWT authentication, and automated ledger reconciliation.
-2. **[urban-air-quality-ml](./urban-air-quality-ml)** — ETL pipeline and regression models predicting urban Air Quality Index (AQI) across hourly pollutant records.
-3. **[enterprise-etl-ml-dashboard](./enterprise-etl-ml-dashboard)** — Data cleaning pipeline, supervised ML classification, and interactive Streamlit analytics dashboard.
-4. **[fullstack-ecommerce-platform](./fullstack-ecommerce-platform)** — Full-stack web application built with Django/FastAPI and React featuring JWT/OAuth2 authentication and pytest suites.
-5. **[electricity-billing-engine](./electricity-billing-engine)** — Normalized 5-table relational database and Python backend automating tiered electricity tariff calculations.
+1. **[federated-wifi-infrastructure](https://github.com/arkbcodes/federated-wifi-infrastructure)** — Prototype for a centrally managed public Wi-Fi network with FastAPI microservices, JWT authentication, and automated ledger reconciliation.
+2. **[urban-air-quality-ml](https://github.com/arkbcodes/urban-air-quality-ml)** — ETL pipeline and regression models predicting urban Air Quality Index (AQI) across hourly pollutant records.
+3. **[enterprise-etl-ml-dashboard](https://github.com/arkbcodes/enterprise-etl-ml-dashboard)** — Data cleaning pipeline, supervised ML classification, and interactive Streamlit analytics dashboard.
+4. **[fullstack-ecommerce-platform](https://github.com/arkbcodes/fullstack-ecommerce-platform)** — Full-stack web application built with Django/FastAPI and React featuring JWT/OAuth2 authentication and pytest suites.
+5. **[electricity-billing-engine](https://github.com/arkbcodes/electricity-billing-engine)** — Normalized 5-table relational database and Python backend automating tiered electricity tariff calculations.
